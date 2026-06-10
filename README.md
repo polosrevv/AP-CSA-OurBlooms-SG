@@ -1,0 +1,1 @@
+This is a school asignment assigned in my AP CSA course as part of some like web design in preperation for next year... the main.html and css is on my school computer so its missing ill update it later.
